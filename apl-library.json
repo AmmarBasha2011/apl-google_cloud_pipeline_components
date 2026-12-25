@@ -1,0 +1,20 @@
+{
+  "name": "google_cloud_pipeline_components",
+  "package": "google-cloud-pipeline-components",
+  "version": "1.0.0",
+  "title": "مكتبة google_cloud_pipeline_components للغة APL",
+  "description": "مكتبة google_cloud_pipeline_components للغة APL. كلمات عربية للغة APL تلف حزمة google_cloud_pipeline_components.",
+  "entry": "google_cloud_pipeline_components_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "google-cloud-pipeline-components"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "google_cloud_pipeline_components"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-google_cloud_pipeline_components"
+}
