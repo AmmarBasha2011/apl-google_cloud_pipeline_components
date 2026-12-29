@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة google_cloud_pipeline_components للغة APL
 
 مكتبة google_cloud_pipeline_components للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google_cloud_pipeline_components`.
